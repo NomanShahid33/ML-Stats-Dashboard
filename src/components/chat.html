@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/dashboard.css">
+    <title>Chat Interface</title>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="button-container">
+            <button class="btn" id="total">Total</button>
+            <button class="btn" id="normal">Normal</button>
+            <button class="btn" id="threats">Threats</button>
+            <button class="btn" id="false-positive">False Positive</button>
+        </div>
+        <div class="chat-box">
+            <div class="alert-box" id="alert-box">
+                <h3>Alerts</h3>
+                <div class="alert-messages" id="alert-messages"></div>
+            </div>
+            <div class="message-box" id="message-box">
+                <h3>Chat</h3>
+                <div class="messages" id="messages"></div>
+                <input type="text" id="chat-input" placeholder="Type your message..." />
+                <button id="send-message">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="../scripts/dashboard.js"></script>
+</body>
+</html>

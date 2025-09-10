@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Stats Dashboard</title>
+    <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <div class="button-group">
+            <button class="dashboard-button" id="total-btn">Total</button>
+            <button class="dashboard-button" id="normal-btn">Normal</button>
+            <button class="dashboard-button" id="threats-btn">Threats</button>
+            <button class="dashboard-button" id="false-positive-btn">False Positive</button>
+        </div>
+        
+        <div class="chat-container">
+            <div class="alerts-box">
+                <h2>Alerts</h2>
+                <div id="alerts-display" class="alerts-display"></div>
+            </div>
+            <div class="chat-box">
+                <h2>Chat</h2>
+                <div id="chat-display" class="chat-display"></div>
+                <input type="text" id="chat-input" class="chat-input" placeholder="Type your message...">
+                <button id="send-chat" class="send-button">Send</button>
+            </div>
+        </div>
+    </div>
+    <script src="../scripts/dashboard.js"></script>
+</body>
+</html>
